@@ -1,4 +1,5 @@
-"""Fetch the Wikipedia summary behind each (country, decade) story note, so every note is written from its source.
+"""Fetch the Wikipedia summary (the article's lead section) behind each (country, decade) story note, so every note is
+written from its source. Articles already in tools/sources.json are kept; new ones are asked for 20 at a time.
 Writes tools/sources.json: {country: {decade: {title, url, extract}}}. Run from the project root."""
 import json, sys, time, urllib.parse, urllib.request
 
@@ -10,12 +11,24 @@ ARTICLES = {
 }
 
 
-def summary(title):
-    url = 'https://en.wikipedia.org/api/rest_v1/page/summary/' + urllib.parse.quote(title.replace(' ', '_'), safe='')
-    request = urllib.request.Request(url, headers={'User-Agent': 'periodify-data-build/1.0 (static site build script)'})
-    with urllib.request.urlopen(request, timeout=20) as response:
-        data = json.load(response)
-    return {'title': data.get('title', title), 'url': data.get('content_urls', {}).get('desktop', {}).get('page', ''), 'extract': data.get('extract', '')}
+def summaries(titles):
+    """{asked-for title: {title, url, extract}} for up to 20 articles in one request; missing articles and disambiguation pages are left out."""
+    query = urllib.parse.urlencode({'action': 'query', 'format': 'json', 'formatversion': 2, 'redirects': 1, 'titles': '|'.join(titles),
+                                    'prop': 'extracts|info', 'inprop': 'url', 'exintro': 1, 'explaintext': 1, 'exlimit': 20})
+    request = urllib.request.Request('https://en.wikipedia.org/w/api.php?' + query, headers={'User-Agent': 'periodify-data-build/1.0 (static site build script)'})
+    with urllib.request.urlopen(request, timeout=25) as response:
+        data = json.load(response)['query']
+    renamed = {r['from']: r['to'] for kind in ('normalized', 'redirects') for r in data.get(kind, [])}
+    pages = {p['title']: p for p in data['pages'] if p.get('extract') and 'may refer to' not in p['extract'][:200]}
+    out = {}
+    for asked in titles:
+        title = asked
+        for _ in range(3):  # normalised, then redirected
+            title = renamed.get(title, title)
+        if title in pages:
+            page = pages[title]
+            out[asked] = {'title': title, 'url': page['canonicalurl'], 'extract': page['extract'].strip()}
+    return out
 
 
 def main():
@@ -23,22 +36,24 @@ def main():
         out = json.load(open('tools/sources.json', encoding='utf-8'))
     except (OSError, ValueError):
         out = {}
-    for country, rows in ARTICLES.items():
-        for decade, title in rows.items():
-            have = out.get(country, {}).get(str(decade))
-            if have and have.get('extract'):
-                continue
-            for attempt in range(5):
-                try:
-                    out.setdefault(country, {})[str(decade)] = summary(title)
-                    print('ok  ', country[:6], decade, title, flush=True)
-                    break
-                except Exception as error:
-                    if '404' in str(error):
-                        print('FAIL', country[:6], decade, title, error, flush=True)
-                        break
-                    time.sleep(6 * (attempt + 1))
-            time.sleep(2)
+    todo = [(country, decade, title) for country, rows in ARTICLES.items() for decade, title in rows.items()
+            if not out.get(country, {}).get(str(decade), {}).get('extract')]
+    for i in range(0, len(todo), 20):
+        batch = todo[i:i + 20]
+        for attempt in range(4):
+            try:
+                found = summaries([title for _, _, title in batch])
+                break
+            except OSError as error:
+                print('retry', error, flush=True)
+                time.sleep(4 * (attempt + 1))
+        else:
+            sys.exit('Wikipedia did not answer; nothing was written.')
+        for country, decade, title in batch:
+            if title in found:
+                out.setdefault(country, {})[str(decade)] = found[title]
+            print('ok  ' if title in found else 'FAIL', country[:6], decade, title, flush=True)
+        time.sleep(1)
     with open('tools/sources.json', 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
 
