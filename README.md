@@ -17,7 +17,7 @@ Then open <http://localhost:4174>.
 ## How the page unfolds
 
 1. **Opening** (`threshold.js`): a close-up of a spinning record and the headline. Scrolling through the runway plays one timeline: the headline fades and drifts up, the photograph darkens and scales very slightly, the scene settles into charcoal with one thin gold ring behind where the Earth will be, the Earth fades up with its blue atmosphere, then navigation, the atlas copy and the player arrive in turn. Every frame is a pure function of the scroll position, so scrolling back reverses it, and nothing blocks interaction. Reduced motion replaces it with a cross-fade. `reveal.js` fades each section below the atlas in once as it arrives.
-2. **Atlas**: the Earth, with eight featured places (United States, Japan, India, United Kingdom, France, Spain, Germany, Russia). Choosing a place, on the globe or the list, draws a line from that point to three notes: the place, the decade there, and a song.
+2. **Atlas**: the Earth, with the featured places listed in `FEATURED` in `app.js`. Choosing a place, on the globe or the list, draws a line from that point to three notes: the place, the decade there, and a song.
 3. **Eras**: a 3D carousel of the 13 decades from the 1900s to now (click, arrow keys, swipe).
 4. **Listening room**: a vinyl record carrying the real cover art, a waveform drawn from the audio actually playing, and the recordings for the place and decade.
 5. **Beyond the music**: notes for the place and decade, each with its source.

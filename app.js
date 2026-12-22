@@ -106,7 +106,7 @@ function fadeIn(element) {
   element.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 520, easing: 'cubic-bezier(.16,1,.3,1)' });
 }
 
-// ---------------------------------------------------------------- atlas: four researched places
+// ---------------------------------------------------------------- atlas: the traced places
 function renderAtlasPlaces() {
   $('atlasPlaces').innerHTML = FEATURED.map((name) => {
     const meta = COUNTRY_META[name];
@@ -368,7 +368,7 @@ function initGlobe() {
       requestAnimationFrame(() => requestAnimationFrame(syncGlobeRunning));
     } catch (error) {
       $('globeWrap').classList.add('globe-fallback');
-      $('globe').innerHTML = '<div class="fallback-earth"><span>The Earth could not load.<br />The four places and search still work.</span></div>';
+      $('globe').innerHTML = '<div class="fallback-earth"><span>The Earth could not load.<br />The listed places and search still work.</span></div>';
       setStatus('Earth unavailable', 'offline');
       console.warn('Periodify globe unavailable:', error);
     }

@@ -127,7 +127,7 @@ body.earth-offline .status-dot { background: var(--red); }
 .icon-button:hover { color: var(--ivory); border-color: var(--gold); }
 .icon-button:active { transform: scale(0.94); }
 
-/* ---------------------------------------------------------------- atlas: the monumental Earth, the four places, the panels */
+/* ---------------------------------------------------------------- atlas: the monumental Earth, the traced places, the panels */
 .atlas { --globe: min(calc((100svh - var(--player)) * 1.06), 60vw); display: block; min-height: calc(100svh - var(--player)); }
 .atlas-copy { position: absolute; z-index: 3; left: var(--gutter); top: calc(var(--topbar) + clamp(24px, 6vh, 72px)); width: min(23rem, 29vw); }
 .atlas-title { font: 400 clamp(40px, 4.4vw, 76px)/1 var(--display); letter-spacing: -0.025em; text-wrap: balance; }
@@ -137,13 +137,24 @@ body.earth-offline .status-dot { background: var(--red); }
 .atlas-place { display: grid; align-content: start; gap: 2px; width: 100%; height: 100%; padding: 9px 0; border-bottom: 1px solid var(--line); text-align: left; }
 .atlas-place-name { font: 400 18px/1.15 var(--display); letter-spacing: -0.01em; transition: color var(--fast), transform var(--med) var(--ease); }
 .atlas-place-meta { color: var(--mute); font-size: 12px; }
-/* short screens: names only, so all eight stay above the player */
+/* beside the globe: names only, in tight rows, so the whole list stays above the player */
+@media (min-width: 1101px), (min-width: 721px) and (orientation: landscape) {
+  .atlas-place { padding: 6px 0; }
+  .atlas-place-name { font-size: 17px; }
+  .atlas-place-meta { display: none; }
+}
 @media (max-height: 800px) and (min-width: 1101px), (max-height: 800px) and (min-width: 721px) and (orientation: landscape) {
   .atlas-lede { margin-top: 12px; }
   .atlas-places { margin-top: 14px; }
-  .atlas-place { padding: 7px 0; }
-  .atlas-place-meta { display: none; }
+  .atlas-place { padding: 4px 0; }
+  .atlas-place-name { font-size: 16px; }
   .atlas-note { margin-top: 10px; }
+}
+/* very short: three columns, and the count gives way to the list */
+@media (max-height: 720px) and (min-width: 1101px), (max-height: 720px) and (min-width: 721px) and (orientation: landscape) {
+  .atlas-places { grid-template-columns: repeat(3, auto); column-gap: 14px; }
+  .atlas-place-name { font-size: 15px; white-space: nowrap; }
+  .atlas-note { display: none; }
 }
 .atlas-place:hover .atlas-place-name { color: var(--gold-hi); transform: translateX(4px); }
 .atlas-place[aria-pressed="true"] .atlas-place-name { color: var(--gold); }
@@ -659,7 +670,7 @@ body.earth-offline .status-dot { background: var(--red); }
 /* portrait tablets, phones and short landscape screens: the atlas stacks (words, Earth, then the notes it opens) */
 @media (max-width: 1100px) and (orientation: portrait), (max-width: 720px), (max-height: 560px) and (orientation: landscape) {
   .atlas { display: flex; flex-direction: column; min-height: 0; padding-bottom: 40px; }
-  /* the title, then the Earth, then whatever it opens, then the four places */
+  /* the title, then the Earth, then whatever it opens, then the traced places */
   .atlas-copy { display: contents; }
   .atlas-title { order: 1; max-width: 40rem; margin-top: 28px; }
   .atlas-lede { order: 2; }
