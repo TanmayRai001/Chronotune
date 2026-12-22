@@ -11,6 +11,7 @@ ARTICLES = {
     'France': {1900: 'Café-chantant', 1910: 'Harry Fragson', 1920: 'Mon Homme', 1930: 'Quintette du Hot Club de France', 1940: 'La Vie en rose', 1950: 'Chanson', 1960: 'Yé-yé', 1970: 'Supernature (song)', 1980: 'Indochine (band)', 1990: 'French house', 2000: 'Nouvelle Chanson', 2010: 'PNL (rap duo)', 2020: 'Voilà (Barbara Pravi song)'},
     'Spain': {1900: 'Zarzuela', 1910: 'Cuplé', 1920: 'Concurso de Cante Jondo', 1930: 'Copla (music)', 1940: 'Lola Flores', 1950: 'The Last Torch Song', 1960: 'Black Is Black', 1970: 'Eres tú', 1980: 'La Movida Madrileña', 1990: 'Macarena', 2000: 'Operación Triunfo (Spanish TV series)', 2010: 'El mal querer', 2020: 'El Madrileño'},
     'Germany': {1900: 'Berliner Luft', 1910: 'Claire Waldoff', 1920: 'The Threepenny Opera', 1930: "Falling in Love Again (Can't Help It)", 1940: 'Lili Marleen', 1950: 'Freddy Quinn', 1960: 'Star-Club', 1970: 'Kraftwerk', 1980: '99 Luftballons', 1990: 'Love Parade', 2000: 'Wir sind Helden', 2010: 'Atemlos durch die Nacht', 2020: 'Komet (song)'},
+    'Russia': {1900: 'Anastasia Vyaltseva', 1910: 'Farewell of Slavianka', 1920: 'Boris Fomin', 1930: 'Jolly Fellows', 1940: 'Dark Is the Night (Soviet song)', 1950: 'Ribs (recordings)', 1960: 'Bard (Soviet Union)', 1970: 'VIA (music)', 1980: 'Leningrad Rock Club', 1990: 'Ruki Vverh!', 2000: 'T.A.T.u.', 2010: 'Skibidi (Little Big song)', 2020: 'Uno (Little Big song)'},
 }
 
 
