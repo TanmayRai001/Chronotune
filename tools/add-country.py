@@ -8,6 +8,7 @@ recordings ([decade, year, title, performer, archive.org identifier]). The rules
 is kept only when the catalogue has it, with a preview, dated inside the decade. Archive items must be dated before 1926.
 Needs one request per artist, spaced to stay inside Apple's limit of about 20 a minute."""
 import importlib.util, json, os, sys, time, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -76,8 +77,10 @@ def add(slug):
     with open(os.path.join(HERE, 'countries', f'{slug}.json'), encoding='utf-8') as f:
         spec = json.load(f)
     found, missing = {}, []
-    for decade, year, title, artist, identifier in spec.get('archive', []):
-        song = archive(year, title, artist, identifier)
+    rows = spec.get('archive', [])
+    with ThreadPoolExecutor(3) as pool:
+        songs = list(pool.map(lambda row: archive(*row[1:]), rows))
+    for (decade, year, title, artist, identifier), song in zip(rows, songs):
         found.setdefault(decade, []).append(song) if song else missing.append(f'{decade} {artist} - {title}')
     for decade, picks in spec['songs'].items():
         for artist, title, *by_title in picks:
