@@ -10,7 +10,7 @@ const ICONS = './assets/icons/sprite.svg';
 // ---------------------------------------------------------------- archive data
 // The featured places are traced decade by decade (songs in data/songs.json; notes in data/notes.json for the first four).
 // The others keep a lighter overview; every other country on the globe is still selectable.
-const FEATURED = ['United States of America', 'Japan', 'India', 'United Kingdom', 'France', 'Spain', 'Germany', 'Russia', 'Brazil', 'Mexico'];
+const FEATURED = ['United States of America', 'Japan', 'India', 'United Kingdom', 'France', 'Spain', 'Germany', 'Russia', 'Brazil', 'Mexico', 'Argentina'];
 const COUNTRY_META = {
   'United States of America': { display: 'United States', short: 'US', region: 'North America', lat: 38.9, lng: -77, palette: ['#bf805c', '#7d8d78'], overview: 'Blues, jazz, country, rock and roll, soul and hip-hop all took shape in the United States, and records, radio and film carried them around the world.', genres: ['blues', 'jazz', 'rock and roll', 'soul', 'hip-hop'], artists: ['Louis Armstrong', 'Aretha Franklin', 'Kendrick Lamar'] },
   'Japan': { region: 'East Asia', lat: 35.7, lng: 139.7, palette: ['#a96d68', '#6d8190'], overview: 'Japanese popular music runs from prewar and postwar kayōkyoku and enka through city pop and electronic pioneers to J-pop and anime-era hits.', genres: ['kayōkyoku', 'enka', 'city pop', 'J-pop'], artists: ['Hibari Misora', 'Yellow Magic Orchestra', 'Hikaru Utada'] },
@@ -25,6 +25,7 @@ const COUNTRY_META = {
   'South Africa': { region: 'Southern Africa', lat: -30.6, lng: 22.9, palette: ['#b17b5b', '#647d78'], overview: 'South African music holds memory and release in the same measure, from township jazz and mbaqanga to the deep, patient pulse of house.', genres: ['amapiano', 'jazz', 'house'], artists: ['Miriam Makeba', 'Hugh Masekela', 'Kabza De Small'] },
   'Mexico': { region: 'North America', lat: 19.4, lng: -99.1, palette: ['#b77b5c', '#75886e'], overview: 'Mexican music carries a vivid dialogue between tradition and reinvention, from the brass of the plaza to the intimate scale of the bedroom.', genres: ['ranchera', 'rock en español', 'cumbia'], artists: ['Chavela Vargas', 'Café Tacvba', 'Natalia Lafourcade'] },
   'Jamaica': { region: 'Caribbean', lat: 18.1, lng: -77.3, palette: ['#c17d55', '#6f8c72'], overview: 'A small island with an outsized echo: ska, reggae, dub and dancehall, each one a new way of making space inside the beat.', genres: ['reggae', 'dub', 'dancehall'], artists: ['Lee “Scratch” Perry', 'Bob Marley', 'Grace Jones'] },
+  'Argentina': { region: 'South America', lat: -34.6, lng: -58.4, palette: ['#8f6f63', '#5f7f92'], overview: 'Tango grew up around Buenos Aires and filled its dance halls for decades; folk song, rock sung in Spanish and a new wave of trap and pop followed.', genres: ['tango', 'folklore', 'rock nacional', 'trap'], artists: ['Carlos Gardel', 'Mercedes Sosa', 'Soda Stereo'] },
 };
 // world-atlas names the US "United States of America"; search and saved items may use the short name.
 const COUNTRY_ALIASES = { 'United States': 'United States of America' };
