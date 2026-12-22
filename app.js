@@ -10,7 +10,7 @@ const ICONS = './assets/icons/sprite.svg';
 // ---------------------------------------------------------------- archive data
 // The featured places are traced decade by decade (songs in data/songs.json; notes in data/notes.json for the first four).
 // The others keep a lighter overview; every other country on the globe is still selectable.
-const FEATURED = ['United States of America', 'Japan', 'India', 'United Kingdom', 'France', 'Spain', 'Germany', 'Russia', 'Brazil', 'Mexico', 'Argentina', 'Italy', 'South Korea', 'Jamaica', 'Nigeria'];
+const FEATURED = ['United States of America', 'Japan', 'India', 'United Kingdom', 'France', 'Spain', 'Germany', 'Russia', 'Brazil', 'Mexico', 'Argentina', 'Italy', 'South Korea', 'Jamaica', 'Nigeria', 'South Africa'];
 const COUNTRY_META = {
   'United States of America': { display: 'United States', short: 'US', region: 'North America', lat: 38.9, lng: -77, palette: ['#bf805c', '#7d8d78'], overview: 'Blues, jazz, country, rock and roll, soul and hip-hop all took shape in the United States, and records, radio and film carried them around the world.', genres: ['blues', 'jazz', 'rock and roll', 'soul', 'hip-hop'], artists: ['Louis Armstrong', 'Aretha Franklin', 'Kendrick Lamar'] },
   'Japan': { region: 'East Asia', lat: 35.7, lng: 139.7, palette: ['#a96d68', '#6d8190'], overview: 'Japanese popular music runs from prewar and postwar kayōkyoku and enka through city pop and electronic pioneers to J-pop and anime-era hits.', genres: ['kayōkyoku', 'enka', 'city pop', 'J-pop'], artists: ['Hibari Misora', 'Yellow Magic Orchestra', 'Hikaru Utada'] },
