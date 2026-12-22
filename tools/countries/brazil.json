@@ -1,0 +1,135 @@
+{
+ "country": "Brazil",
+ "store": "br",
+ "archive": [
+  [1900, 1908, "Estás Melhor?", "Banda da Casa Edison", "estasmelhor1908"],
+  [1910, 1910, "Noite serena", "Mário Pinheiro", "loc-jukebox-129204-noite-serena"],
+  [1910, 1910, "O soldado perdeu a parada", "Mário Pinheiro", "loc-jukebox-129210-o-soldado-perdeu-a-parada"],
+  [1910, 1910, "O sertanejo enamorado", "Mário Pinheiro", "loc-jukebox-129216-o-sertanejo-enamorado"],
+  [1910, 1912, "Iracema", "Banda da Casa Edison", "iracema_20220515"],
+  [1910, 1913, "O Fresco", "Bahiano", "bahiano-o-fresco"],
+  [1910, 1917, "A Baratinha", "Bahiano", "BahianoABARATINHAMrioSSoJoJoRabeloGravaavoDe1917"]
+ ],
+ "songs": {
+  "1930": [
+   ["Carmen Miranda", "Ta-hi"],
+   ["Carmen Miranda", "No Tabuleiro da Baiana"],
+   ["Carmen Miranda", "Cachorro Vira Lata"],
+   ["Carmen Miranda", "O Que e Que a Baiana Tem"],
+   ["Noel Rosa", "Com Que Roupa?"],
+   ["Francisco Alves", "Fita Amarela"],
+   ["Francisco Alves", "Brasil"]
+  ],
+  "1940": [
+   ["Carmen Miranda", "Disseram Que Voltei Americanizada"],
+   ["Carmen Miranda", "Tico Tico"],
+   ["Carmen Miranda", "Chica Chica Boom Chic"],
+   ["Nelson Gonçalves", "Normalista"],
+   ["Francisco Alves", "Valsa da Despedida"],
+   ["Orlando Silva", "Jardim da Infância"],
+   ["Ataulfo Alves", "Ai, que saudades da Amélia"]
+  ],
+  "1950": [
+   ["João Gilberto", "Chega de Saudade"],
+   ["João Gilberto", "Brigas, Nunca Mais"],
+   ["Elizeth Cardoso", "Canção do Amor Demais"],
+   ["Elizeth Cardoso", "Outra Vez"],
+   ["Dorival Caymmi", "Maracangalha"],
+   ["Dorival Caymmi", "Quem Vem Pra Beira Do Mar"],
+   ["Jackson do Pandeiro", "Sebastiana"],
+   ["Jackson do Pandeiro", "Cantiga do Sapo"],
+   ["Ângela Maria", "Babalu"],
+   ["Maysa", "Ouça"],
+   ["Maysa", "Meu Mundo Caiu"],
+   ["Cauby Peixoto", "Conceição"]
+  ],
+  "1960": [
+   ["João Gilberto", "The Girl from Ipanema"],
+   ["Jorge Ben Jor", "Mas, Que Nada!"],
+   ["Jorge Ben Jor", "País Tropical"],
+   ["Os Mutantes", "A Minha Menina"],
+   ["Caetano Veloso", "Alegria, Alegria"],
+   ["Gal Costa", "Baby"],
+   ["Gilberto Gil", "Aquele Abraço"],
+   ["Roberto Carlos", "Quero Que Vá Tudo Pro Inferno"],
+   ["Chico Buarque", "A Banda"],
+   ["Elis Regina", "Upa Neguinho"],
+   ["Milton Nascimento", "Travessia"]
+  ],
+  "1970": [
+   ["Chico Buarque", "Construção"],
+   ["Elis Regina", "Águas de Março"],
+   ["Elis Regina", "Como Nossos Pais"],
+   ["Tim Maia", "Gostava Tanto De Você"],
+   ["Milton Nascimento", "Tudo o Que Você Podia Ser"],
+   ["Roberto Carlos", "Detalhes"],
+   ["Cartola", "O Mundo É um Moinho"],
+   ["Cartola", "Preciso Me Encontrar"],
+   ["Novos Baianos", "A Menina Dança"],
+   ["Novos Baianos", "Preta Pretinha"],
+   ["Secos & Molhados", "Sangue Latino"],
+   ["Rita Lee", "Ovelha Negra"],
+   ["Raul Seixas", "Metamorfose Ambulante"]
+  ],
+  "1980": [
+   ["Tim Maia", "O Descobridor dos Sete Mares"],
+   ["Gilberto Gil", "Palco"],
+   ["Rita Lee", "Lança Perfume"],
+   ["Legião Urbana", "Tempo Perdido"],
+   ["Legião Urbana", "Será"],
+   ["Os Paralamas do Sucesso", "Meu Erro"],
+   ["Os Paralamas do Sucesso", "Alagados"],
+   ["Cazuza", "Exagerado"],
+   ["Cazuza", "Ideologia"],
+   ["Djavan", "Samurai"],
+   ["Djavan", "Oceano"],
+   ["Titãs", "Comida"],
+   ["Milton Nascimento", "Canção Da América"]
+  ],
+  "1990": [
+   ["Chico Science & Nação Zumbi", "A Cidade"],
+   ["Chico Science & Nação Zumbi", "Maracatu Atômico"],
+   ["Racionais MC's", "Diário de um Detento"],
+   ["Racionais MC's", "Capítulo 4, Versículo 3"],
+   ["Sepultura", "Roots Bloody Roots"],
+   ["Marisa Monte", "Ainda Lembro"],
+   ["Marisa Monte", "Beija Eu"],
+   ["Jorge Ben Jor", "W/Brasil"],
+   ["Daniela Mercury", "O Canto da Cidade"],
+   ["Skank", "Garota Nacional"],
+   ["Los Hermanos", "Anna Júlia"]
+  ],
+  "2000": [
+   ["Seu Jorge", "Burguesinha"],
+   ["Los Hermanos", "Último Romance"],
+   ["Tribalistas", "Já Sei Namorar"],
+   ["Tribalistas", "Velha Infância"],
+   ["Ivete Sangalo", "Festa"],
+   ["Marisa Monte", "Amor I Love You"],
+   ["Céu", "Malemolência"],
+   ["CSS", "Music Is My Hot Hot Sex"],
+   ["Charlie Brown Jr.", "Só os Loucos Sabem"]
+  ],
+  "2010": [
+   ["Michel Teló", "Ai Se Eu Te Pego"],
+   ["Anitta", "Show das Poderosas"],
+   ["Anitta", "Vai Malandra"],
+   ["Emicida", "AmarElo"],
+   ["Criolo", "Não Existe Amor em SP"],
+   ["Liniker", "Zero"],
+   ["IZA", "Pesadão"]
+  ],
+  "2020": [
+   ["Anitta", "Envolver"],
+   ["Marina Sena", "Por Supuesto"],
+   ["Liniker", "Baby 95"],
+   ["Liniker", "CAJU"],
+   ["Ludmilla", "Maldivas"],
+   ["Marília Mendonça", "Leão"],
+   ["Jão", "Idiota"],
+   ["Jão", "Me Lambe"],
+   ["Gloria Groove", "A Queda"],
+   ["Emicida", "Acabou, Mas Tem"]
+  ]
+ }
+}
