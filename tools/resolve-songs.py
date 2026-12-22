@@ -235,7 +235,7 @@ def search(term, store):
 
 
 # other recordings of the song are not the song: live takes, remixes, instrumentals, karaoke, awards-show and tribute albums
-BAD_VERSION = re.compile(r'\b(live|instrumental|karaoke|remix|re-?eq|mix|a ?capp?ella|awards|tribute|cover|made famous|dub|re-?recorded|re-?recording|short version|on vacation|(19|20)\d\d version|sad version)\b|カラオケ|リミックス|ライブ|インストゥル|en (public|direct|vivo|directo|concierto)|directo|ac[uú]stic[oa]|karaok[eé]|maqueta|концерт|караоке|инструментал|минус|ремикс|кавер|live-version|instrumental-version|portuguese|italienne|italiana|japanese version|darkchild|alternative single version|alternate version|twilight|version orchestrale|orchestral version|session rue boyer|acoustic session|em version|em-version|version japonaise|version allemande|version anglaise|version espagnole|english version|rmx|remake|demo|extended|lange version|wm-version|mezcla|acoustic|unplugged|акуст\w*|итальянская версия|\w+ская версия', re.I)
+BAD_VERSION = re.compile(r'\b(live|instrumental|karaoke|remix|re-?eq|mix|a ?capp?ella|awards|tribute|cover|made famous|dub|re-?recorded|re-?recording|short version|on vacation|(19|20)\d\d version|sad version)\b|カラオケ|リミックス|ライブ|インストゥル|en (public|direct|vivo|directo|concierto)|directo|ac[uú]stic[oa]|karaok[eé]|maqueta|концерт|караоке|инструментал|минус|ремикс|кавер|live-version|instrumental-version|portuguese|italienne|italiana|japanese version|darkchild|alternative single version|alternate version|twilight|version orchestrale|orchestral version|session rue boyer|acoustic session|em version|em-version|version japonaise|version allemande|version anglaise|version espagnole|english version|rmx|remake|demo|extended|lange version|wm-version|mezcla|acoustic|unplugged|акуст\w*|итальянская версия|\w+ская версия|a[ou] vivo|dal vivo|en concert|라이브|노래방|리믹스', re.I)
 AVOID = {('A.R. Rahman', 'Jai Ho'): 'pussycat', ('Arijit Singh', 'Deva Deva'): 'tamil|telugu|malayalam|kannada', ('Manu Chao', 'Clandestino'): 'calypso',
          ('Celtas Cortos', '20 de abril'): 'fito', ('Enrique Iglesias', 'Bailando'): 'mickael'}
 
@@ -250,7 +250,7 @@ def close(a, b):
 
 def bad_version(r):
     brackets = ' '.join(re.findall(r'[\(\[](.*?)[\)\]]', r.get('trackName', '')))
-    return bool(BAD_VERSION.search(brackets) or re.search(r'\b(live|awards|tribute|karaoke|remixes|re-?recorded)\b|盆踊り|en (public|vivo|directo|concierto)|\ben direct\b|караоке|концерт|ремиксы|live at|unplugged|acoustic|acústico|акустика|mixes', r.get('collectionName', ''), re.I))
+    return bool(BAD_VERSION.search(brackets) or re.search(r'\b(live|awards|tribute|karaoke|remixes|re-?recorded)\b|盆踊り|en (public|vivo|directo|concierto)|\ben direct\b|караоке|концерт|ремиксы|live at|unplugged|acoustic|acústico|акустика|mixes|ao vivo|dal vivo|라이브|sped up|slowed', r.get('collectionName', ''), re.I))
 
 
 def same_artist(want, credited):
