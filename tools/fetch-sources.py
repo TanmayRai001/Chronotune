@@ -18,6 +18,7 @@ ARTICLES = {
     'Italy': {1900: 'Enrico Caruso', 1910: "'O surdato 'nnammurato", 1920: 'Turandot', 1930: "Parlami d'amore Mariù", 1940: 'Bella ciao', 1950: 'Nel blu, dipinto di blu', 1960: 'Cantagiro', 1970: 'Premiata Forneria Marconi', 1980: 'La voce del padrone (album)', 1990: 'Con te partirò', 2000: 'Xdono', 2010: 'Soldi (song)', 2020: 'Zitti e buoni'},
     'South Korea': {1900: 'National anthem of the Korean Empire', 1910: 'Hong Nan-pa', 1920: 'Arirang (1926 film)', 1930: 'Tears of Mokpo', 1940: 'Aegukga', 1950: 'The Kim Sisters', 1960: 'Shin Joong-hyun', 1970: 'Achim Isul', 1980: 'Deulgukhwa', 1990: 'I Know (Seo Taiji and Boys song)', 2000: 'BoA', 2010: 'Gangnam Style', 2020: 'Dynamite (BTS song)'},
     'Jamaica': {1900: 'Jamaican folk music', 1920: 'Jamaica Anansi Stories', 1930: 'Rastafari', 1940: 'Jah Jerry Haynes', 1950: 'Stanley Motta', 1960: 'Do the Reggay', 1970: 'One Love Peace Concert', 1980: 'Under Mi Sleng Teng', 1990: 'Buju Banton', 2000: 'Dutty Rock', 2010: 'Rapture (EP)', 2020: 'Shenseea'},
+    'Nigeria': {1920: 'Abibu Oluwa', 1930: 'Jùjú music', 1940: 'Hubert Ogunde', 1950: 'Victor Olaiya', 1960: 'Fuji music', 1970: 'Kalakuta Republic', 1980: 'Synchro System', 1990: 'Salawa Abeni', 2000: 'African Queen (song)', 2010: "Oliver Twist (D'banj song)", 2020: 'Calm Down (Rema song)'},
 }
 
 
