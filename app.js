@@ -1,5 +1,6 @@
 import { createAudioController } from './audio.js';
 import { createGlobe } from './assets/globe/globe.js';
+import DOMPurify from 'dompurify';
 
 // Geographic helpers load from a CDN only when the globe starts, so the page renders without them.
 const TOPO_URL = 'https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/+esm';
@@ -111,10 +112,10 @@ function fadeIn(element) {
 
 // ---------------------------------------------------------------- atlas: the traced places
 function renderAtlasPlaces() {
-  $('atlasPlaces').innerHTML = FEATURED.map((name) => {
+  $('atlasPlaces').innerHTML = DOMPurify.sanitize(FEATURED.map((name) => {
     const meta = COUNTRY_META[name];
     return `<li><button class="atlas-place" data-place="${escapeHTML(name)}" aria-pressed="${name === state.country && state.panelsOpen}"><span class="atlas-place-name">${escapeHTML(meta.display || name)}</span><span class="atlas-place-meta">${escapeHTML(meta.region)}</span></button></li>`;
-  }).join('');
+  }).join(''));
 }
 
 // ---------------------------------------------------------------- atlas: the panels that grow from the chosen point
@@ -138,9 +139,9 @@ function renderPanels(animate) {
 
   const songs = songsFor(state.country, state.decade);
   const first = songs[0];
-  $('panelSong').innerHTML = first
+  $('panelSong').innerHTML = DOMPurify.sanitize(first
     ? `${safeURL(first.artwork) ? `<img class="panel-art" src="${escapeHTML(first.artwork)}" alt="" width="56" height="56" loading="lazy" />` : `<span class="panel-art art-year">${first.year}</span>`}<div><strong>${escapeHTML(first.title)}</strong><span>${escapeHTML(first.artist)} · ${first.year}</span><small>${songs.length} recording${songs.length === 1 ? '' : 's'} from the ${state.decade}s</small></div>`
-    : `<div><strong>No recordings traced yet</strong><span>${FEATURED.includes(state.country) ? `Nothing from the ${state.decade}s here passed the catalogue check.` : 'Songs are traced for the featured places so far.'}</span></div>`;
+    : `<div><strong>No recordings traced yet</strong><span>${FEATURED.includes(state.country) ? `Nothing from the ${state.decade}s here passed the catalogue check.` : 'Songs are traced for the featured places so far.'}</span></div>`);
   $('listenButton').disabled = !first;
   renderAtlasPlaces();
   if (animate && state.panelsOpen) [...panels.children].forEach((child, index) => setTimeout(() => fadeIn(child), index * 90));
@@ -179,7 +180,7 @@ function closePanels() { state.panelsOpen = false; leaderDrawn = false; renderPa
 // ---------------------------------------------------------------- decade archive: the 3D carousel
 function buildCarousel() {
   const stage = $('timelineList');
-  stage.innerHTML = DECADES.map((decade) => `<button class="era-card" role="radio" data-decade="${decade}" aria-label="The ${decade}s"><span class="era-numeral" aria-hidden="true">${String(decade).slice(2)}</span><span class="era-year">${decade}s</span><span class="era-range">${decadeRange(decade)}</span><span class="era-line">${DECADE_CONTEXT[decade]}</span><span class="era-count" data-count></span></button>`).join('');
+  stage.innerHTML = DOMPurify.sanitize(DECADES.map((decade) => `<button class="era-card" role="radio" data-decade="${decade}" aria-label="The ${decade}s"><span class="era-numeral" aria-hidden="true">${String(decade).slice(2)}</span><span class="era-year">${decade}s</span><span class="era-range">${decadeRange(decade)}</span><span class="era-line">${DECADE_CONTEXT[decade]}</span><span class="era-count" data-count></span></button>`).join(''));
   $('eraDots').innerHTML = DECADES.map(() => '<i></i>').join('');
   stage.addEventListener('click', (event) => { const card = event.target.closest('[data-decade]'); if (card && !swipe.moved) selectDecade(Number(card.dataset.decade)); });
   stage.addEventListener('keydown', (event) => {
