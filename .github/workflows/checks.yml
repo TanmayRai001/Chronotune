@@ -1,0 +1,25 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Songs, notes and page links
+        run: python -m unittest discover tests
+      - name: JavaScript syntax
+        run: for file in app.js audio.js globe.js reveal.js threshold.js; do node --check "$file" || exit 1; done
+      - name: Notes are built from tools/build-notes.py
+        run: python tools/build-notes.py && git diff --exit-code data/notes.json

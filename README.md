@@ -51,4 +51,10 @@ To rebuild the songs (about ten minutes, because the API is rate-limited):
 python tools/resolve-songs.py
 ```
 
+`tests/test_data.py` checks these rules: every song dated inside its decade, no song twice in a country, every note tied to its source. GitHub runs it on each push to `main` and each pull request (`.github/workflows/checks.yml`). To run it yourself, with nothing to install:
+
+```bash
+python -m unittest discover tests
+```
+
 No API keys or secrets are used anywhere.
