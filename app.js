@@ -8,7 +8,7 @@ const WORLD_URL = 'https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.jso
 const ICONS = './assets/icons/sprite.svg';
 
 // ---------------------------------------------------------------- archive data
-// The featured places are traced decade by decade (songs in data/songs.json; notes in data/notes.json for the first ten).
+// The featured places are traced decade by decade (songs in data/songs.json; notes in data/notes.json for the first twelve).
 // The others keep a lighter overview; every other country on the globe is still selectable.
 const FEATURED = ['United States of America', 'Japan', 'India', 'United Kingdom', 'France', 'Spain', 'Germany', 'Russia', 'Brazil', 'Mexico', 'Argentina', 'Italy', 'South Korea', 'Jamaica', 'Nigeria', 'South Africa'];
 const COUNTRY_META = {

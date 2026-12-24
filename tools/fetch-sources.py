@@ -15,6 +15,7 @@ ARTICLES = {
     'Brazil': {1900: 'Maxixe (dance)', 1910: 'Pelo Telefone', 1920: 'Deixa Falar', 1930: 'Carmen Miranda', 1940: 'Baião (music)', 1950: 'Bossa nova', 1960: 'Tropicália', 1970: 'Clube da Esquina (album)', 1980: 'Rock in Rio', 1990: 'Mangue bit', 2000: 'Tribalistas (2002 album)', 2010: 'Ai Se Eu Te Pego', 2020: 'Envolver'},
     'Mexico': {1910: 'La Cucaracha', 1920: 'Mariachi', 1930: 'Lucha Reyes (Mexican singer)', 1940: 'Los Panchos', 1950: 'Pedro Infante', 1960: 'Sonora Santanera', 1970: 'Festival Rock y Ruedas de Avándaro', 1980: 'Timbiriche', 1990: 'Re (Café Tacuba album)', 2000: 'RBD', 2010: 'Hasta la Raíz', 2020: 'Ella Baila Sola (song)'},
     'Argentina': {1900: 'Tango music', 1910: 'Roberto Firpo', 1920: 'Caminito (song)', 1930: 'El día que me quieras (film)', 1940: 'Aníbal Troilo', 1950: 'Octeto Buenos Aires', 1960: 'La Balsa', 1970: 'Artaud (album)', 1980: 'Clics modernos', 1990: 'El amor después del amor', 2000: 'Bajofondo', 2010: 'Violetta (TV series)', 2020: 'Shakira: Bzrp Music Sessions, Vol. 53'},
+    'Italy': {1900: 'Enrico Caruso', 1910: "'O surdato 'nnammurato", 1920: 'Turandot', 1930: "Parlami d'amore Mariù", 1940: 'Bella ciao', 1950: 'Nel blu, dipinto di blu', 1960: 'Cantagiro', 1970: 'Premiata Forneria Marconi', 1980: 'La voce del padrone (album)', 1990: 'Con te partirò', 2000: 'Xdono', 2010: 'Soldi (song)', 2020: 'Zitti e buoni'},
 }
 
 
