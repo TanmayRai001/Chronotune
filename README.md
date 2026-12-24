@@ -2,6 +2,10 @@
 
 Periodify (formerly Radiooo) is a cinematic atlas of musical history. It opens on a full-screen photograph, fades through charcoal into a large interactive Earth, and lets you choose a place and a decade, listen to real recordings from them, read sourced notes, and compare two places side by side.
 
+**[Open the live site](https://tanmayrai001.github.io/Periodify/)**
+
+[![The opening: a close-up of a spinning record under the words "Every place has a soundtrack."](assets/share/preview.jpg)](https://tanmayrai001.github.io/Periodify/)
+
 ## Run locally
 
 There is no build step or package install. It uses browser ES modules (three.js is vendored; topojson-client, d3-geo, world-atlas and Google Fonts load from public CDNs), so it runs as a small static site.

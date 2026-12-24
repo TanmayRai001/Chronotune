@@ -81,6 +81,11 @@ class Page(unittest.TestCase):
         for path in set(re.findall(r'(?:src|href)="\./([^"#?]+)', page)):
             self.assertTrue((ROOT / path).is_file(), path)
 
+    def test_share_image_exists(self):
+        page = (ROOT / 'index.html').read_text(encoding='utf-8')
+        path = re.search(r'og:image" content="https://tanmayrai001\.github\.io/Periodify/([^"]+)', page).group(1)
+        self.assertTrue((ROOT / path).is_file(), path)
+
 
 if __name__ == '__main__':
     unittest.main()
