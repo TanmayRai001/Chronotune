@@ -254,7 +254,7 @@ function renderRoom() {
   $('listenTitle').textContent = plainTitle(track.title);
   $('listenSub').textContent = track.artist;
   const fullName = plainTitle(track.title) !== track.title ? `<div><dt>${track.source ? 'Full title' : 'Catalogue title'}</dt><dd>${escapeHTML(track.title)}</dd></div>` : '';
-  $('listenFacts').innerHTML = `${fullName}<div><dt>${track.source ? 'Dated' : 'Released'}</dt><dd>${escapeHTML(track.released || track.year)}</dd></div><div><dt>${track.source ? 'Source' : 'Album'}</dt><dd>${escapeHTML(track.album || '—')}</dd></div><div><dt>${track.source ? 'Length' : 'Genre'}</dt><dd>${escapeHTML(track.source ? 'Full recording' : track.genre || '—')}</dd></div><div><dt>Place</dt><dd>${escapeHTML(displayCountry(track.country))} · ${track.decade}s</dd></div>`;
+  $('listenFacts').innerHTML = DOMPurify.sanitize(`${fullName}<div><dt>${track.source ? 'Dated' : 'Released'}</dt><dd>${escapeHTML(track.released || track.year)}</dd></div><div><dt>${track.source ? 'Source' : 'Album'}</dt><dd>${escapeHTML(track.album || '—')}</dd></div><div><dt>${track.source ? 'Length' : 'Genre'}</dt><dd>${escapeHTML(track.source ? 'Full recording' : track.genre || '—')}</dd></div><div><dt>Place</dt><dd>${escapeHTML(displayCountry(track.country))} · ${track.decade}s</dd></div>`);
   const art = safeURL(track.artwork);
   label.style.backgroundImage = art ? `url("${art}")` : '';
   label.style.setProperty('--c1', meta.palette[0]);
@@ -275,13 +275,13 @@ function renderTracks() {
     : archived === songs.length ? 'full recordings from public archives, with the year each archive gives'
       : 'Apple Music previews and full recordings from public archives';
   $('trackCount').textContent = songs.length ? `${songs.length} recording${songs.length === 1 ? '' : 's'} · ${from}` : 'Nothing traced for this place and decade yet';
-  $('trackList').innerHTML = songs.map((track, index) => {
+  $('trackList').innerHTML = DOMPurify.sanitize(songs.map((track, index) => {
     const selected = index === state.trackIndex;
     const playing = selected && state.isPlaying;
     const loading = selected && (state.audioStatus === 'loading' || state.audioStatus === 'buffering') && !playing;
     const art = safeURL(track.artwork);
     return `<li><button class="song-card ${selected ? 'playing' : ''}" data-track="${index}" aria-label="${playing ? 'Pause' : 'Play'} ${escapeHTML(track.title)} by ${escapeHTML(track.artist)}"><span class="song-art">${art ? `<img src="${escapeHTML(art)}" alt="" width="160" height="160" loading="lazy" />` : `<span class="art-year">${track.year}</span>`}<span class="song-state">${playing ? '<span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>' : loading ? '<span class="loader" aria-hidden="true"></span>' : icon('play')}</span></span><span class="song-title">${escapeHTML(track.title)}</span><span class="song-artist">${escapeHTML(track.artist)} · ${track.year}</span></button></li>`;
-  }).join('');
+  }).join(''));
 }
 
 function renderSavedButton() {
@@ -306,14 +306,14 @@ function renderStories() {
     { title: `The ${state.decade}s everywhere`, lead: DECADE_CONTEXT[state.decade], body: 'A note on the decade across the whole archive, not a claim about any one country.', foot: `<a class="story-source" href="https://en.wikipedia.org/wiki/${encodeURIComponent(`${state.decade}s_in_music`)}" target="_blank" rel="noreferrer">Source: ${state.decade}s in music, Wikipedia</a>` },
     { title: 'How songs are chosen', lead: `${songs.length} recording${songs.length === 1 ? '' : 's'} listed for this place and decade.`, body: state.songsMeta ? `${state.songsMeta.rule} Previews, artwork and dates come from the ${state.songsMeta.source}, checked ${state.songsMeta.built}. Some early recordings are public archive files, listed with the year the archive gives.` : '', foot: '' },
   ];
-  $('storyGrid').innerHTML = cards.map((card, index) => `<details class="story" ${index === 0 ? 'open' : ''}><summary><span class="story-title">${escapeHTML(card.title)}</span>${icon('chevron-down', 'ui-icon story-chevron')}</summary><p class="story-lead">${escapeHTML(card.lead)}</p>${card.body ? `<p class="story-body">${escapeHTML(card.body)}</p>` : ''}${card.foot}</details>`).join('');
+  $('storyGrid').innerHTML = DOMPurify.sanitize(cards.map((card, index) => `<details class="story" ${index === 0 ? 'open' : ''}><summary><span class="story-title">${escapeHTML(card.title)}</span>${icon('chevron-down', 'ui-icon story-chevron')}</summary><p class="story-lead">${escapeHTML(card.lead)}</p>${card.body ? `<p class="story-body">${escapeHTML(card.body)}</p>` : ''}${card.foot}</details>`).join(''));
 }
 
 // ---------------------------------------------------------------- comparison
 function renderCompare() {
   const options = (selected) => [...FEATURED, ...Object.keys(COUNTRY_META).filter((name) => !FEATURED.includes(name))].map((name) => `<option value="${escapeHTML(name)}" ${name === selected ? 'selected' : ''}>${escapeHTML(displayCountry(name))}</option>`).join('');
   const decades = (selected) => DECADES.map((decade) => `<option value="${decade}" ${decade === selected ? 'selected' : ''}>${decade}s</option>`).join('');
-  $('compareGrid').innerHTML = state.compare.map((side, slot) => {
+  $('compareGrid').innerHTML = DOMPurify.sanitize(state.compare.map((side, slot) => {
     const meta = metaFor(side.country);
     const note = noteFor(side.country, side.decade);
     const songs = songsFor(side.country, side.decade);
@@ -321,7 +321,7 @@ function renderCompare() {
       ? `<ol class="compare-songs">${songs.slice(0, 3).map((song, index) => { const playing = state.isPlaying && state.tracks[state.trackIndex]?.id === song.id; return `<li><button data-compare-play="${slot}:${index}" aria-label="${playing ? 'Pause' : 'Play'} ${escapeHTML(song.title)}">${icon(playing ? 'pause' : 'play')}<span><strong>${escapeHTML(song.title)}</strong><small>${escapeHTML(song.artist)} · ${song.year}</small></span></button></li>`; }).join('')}</ol>`
       : '<p class="compare-empty">No recordings traced for this pairing yet.</p>';
     return `<article class="compare-side"><div class="compare-pickers"><label><span>Place</span><select data-compare-country="${slot}">${options(side.country)}</select></label><label><span>Decade</span><select data-compare-decade="${slot}">${decades(side.decade)}</select></label></div><h3 class="compare-name">${escapeHTML(displayCountry(side.country))}<em>${side.decade}s</em></h3><p class="compare-note">${escapeHTML(note ? note.text : (meta.archivePending ? meta.overview : DECADE_CONTEXT[side.decade]))}</p><p class="compare-genres">${escapeHTML(meta.genres.join(' · ') || 'Genres pending')}</p>${list}</article>`;
-  }).join('<div class="compare-axis" aria-hidden="true"><span>and</span></div>');
+  }).join('<div class="compare-axis" aria-hidden="true"><span>and</span></div>'));
 }
 
 function renderAll({ animate = false } = {}) {
@@ -584,7 +584,7 @@ function openDiscovery(country, decade) {
 function renderSaved() {
   const content = $('savedContent');
   if (!state.saved.length) { content.innerHTML = '<p class="saved-content-empty">No discoveries saved yet.<span>When a place and decade stay with you, save them from the listening room.</span></p>'; return; }
-  content.innerHTML = `<div class="saved-list">${state.saved.map((item) => `<div class="saved-item"><div><strong>${escapeHTML(displayCountry(item.country))} · ${item.decade}s</strong><small>${escapeHTML(item.genres)}</small></div><button data-open-saved="${escapeHTML(item.key)}"><span>Open</span>${icon('arrow-right')}</button></div>`).join('')}</div>`;
+  content.innerHTML = DOMPurify.sanitize(`<div class="saved-list">${state.saved.map((item) => `<div class="saved-item"><div><strong>${escapeHTML(displayCountry(item.country))} · ${item.decade}s</strong><small>${escapeHTML(item.genres)}</small></div><button data-open-saved="${escapeHTML(item.key)}"><span>Open</span>${icon('arrow-right')}</button></div>`).join('')}</div>`);
   content.querySelectorAll('[data-open-saved]').forEach((button) => button.addEventListener('click', () => {
     const item = state.saved.find((saved) => saved.key === button.dataset.openSaved);
     if (item) openDiscovery(item.country, item.decade);
@@ -613,9 +613,9 @@ function renderSearch(query) {
     DECADES.forEach((decade) => { if (`${decade}s`.includes(normalized)) results.push({ type: 'decade', label: `The ${decade}s`, sub: DECADE_CONTEXT[decade], value: decade }); });
   }
   const box = $('searchResults');
-  box.innerHTML = !normalized ? '<p class="search-hint">Search by country, artist, song, genre or decade. Try “Japan”, “Lata” or “1970”.</p>'
+  box.innerHTML = DOMPurify.sanitize(!normalized ? '<p class="search-hint">Search by country, artist, song, genre or decade. Try “Japan”, “Lata” or “1970”.</p>'
     : results.length ? results.slice(0, 10).map((result) => `<button class="search-result" data-search-type="${result.type}" data-search-value="${escapeHTML(result.value)}"><span><strong>${escapeHTML(result.label)}</strong><small>${escapeHTML(result.sub)}</small></span>${icon('arrow-right')}</button>`).join('')
-      : '<p class="search-hint">Nothing in this part of the archive yet.</p>';
+      : '<p class="search-hint">Nothing in this part of the archive yet.</p>');
   box.querySelectorAll('[data-search-type]').forEach((button) => button.addEventListener('click', () => {
     const { searchType: type, searchValue: value } = button.dataset;
     setView('home');
