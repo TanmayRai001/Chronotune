@@ -16,6 +16,7 @@ ARTICLES = {
     'Mexico': {1910: 'La Cucaracha', 1920: 'Mariachi', 1930: 'Lucha Reyes (Mexican singer)', 1940: 'Los Panchos', 1950: 'Pedro Infante', 1960: 'Sonora Santanera', 1970: 'Festival Rock y Ruedas de Avándaro', 1980: 'Timbiriche', 1990: 'Re (Café Tacuba album)', 2000: 'RBD', 2010: 'Hasta la Raíz', 2020: 'Ella Baila Sola (song)'},
     'Argentina': {1900: 'Tango music', 1910: 'Roberto Firpo', 1920: 'Caminito (song)', 1930: 'El día que me quieras (film)', 1940: 'Aníbal Troilo', 1950: 'Octeto Buenos Aires', 1960: 'La Balsa', 1970: 'Artaud (album)', 1980: 'Clics modernos', 1990: 'El amor después del amor', 2000: 'Bajofondo', 2010: 'Violetta (TV series)', 2020: 'Shakira: Bzrp Music Sessions, Vol. 53'},
     'Italy': {1900: 'Enrico Caruso', 1910: "'O surdato 'nnammurato", 1920: 'Turandot', 1930: "Parlami d'amore Mariù", 1940: 'Bella ciao', 1950: 'Nel blu, dipinto di blu', 1960: 'Cantagiro', 1970: 'Premiata Forneria Marconi', 1980: 'La voce del padrone (album)', 1990: 'Con te partirò', 2000: 'Xdono', 2010: 'Soldi (song)', 2020: 'Zitti e buoni'},
+    'South Korea': {1900: 'National anthem of the Korean Empire', 1910: 'Hong Nan-pa', 1920: 'Arirang (1926 film)', 1930: 'Tears of Mokpo', 1940: 'Aegukga', 1950: 'The Kim Sisters', 1960: 'Shin Joong-hyun', 1970: 'Achim Isul', 1980: 'Deulgukhwa', 1990: 'I Know (Seo Taiji and Boys song)', 2000: 'BoA', 2010: 'Gangnam Style', 2020: 'Dynamite (BTS song)'},
 }
 
 
