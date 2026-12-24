@@ -13,6 +13,7 @@ ARTICLES = {
     'Germany': {1900: 'Berliner Luft', 1910: 'Claire Waldoff', 1920: 'The Threepenny Opera', 1930: "Falling in Love Again (Can't Help It)", 1940: 'Lili Marleen', 1950: 'Freddy Quinn', 1960: 'Star-Club', 1970: 'Kraftwerk', 1980: '99 Luftballons', 1990: 'Love Parade', 2000: 'Wir sind Helden', 2010: 'Atemlos durch die Nacht', 2020: 'Komet (song)'},
     'Russia': {1900: 'Anastasia Vyaltseva', 1910: 'Farewell of Slavianka', 1920: 'Boris Fomin', 1930: 'Jolly Fellows', 1940: 'Dark Is the Night (Soviet song)', 1950: 'Ribs (recordings)', 1960: 'Bard (Soviet Union)', 1970: 'VIA (music)', 1980: 'Leningrad Rock Club', 1990: 'Ruki Vverh!', 2000: 'T.A.T.u.', 2010: 'Skibidi (Little Big song)', 2020: 'Uno (Little Big song)'},
     'Brazil': {1900: 'Maxixe (dance)', 1910: 'Pelo Telefone', 1920: 'Deixa Falar', 1930: 'Carmen Miranda', 1940: 'Baião (music)', 1950: 'Bossa nova', 1960: 'Tropicália', 1970: 'Clube da Esquina (album)', 1980: 'Rock in Rio', 1990: 'Mangue bit', 2000: 'Tribalistas (2002 album)', 2010: 'Ai Se Eu Te Pego', 2020: 'Envolver'},
+    'Mexico': {1910: 'La Cucaracha', 1920: 'Mariachi', 1930: 'Lucha Reyes (Mexican singer)', 1940: 'Los Panchos', 1950: 'Pedro Infante', 1960: 'Sonora Santanera', 1970: 'Festival Rock y Ruedas de Avándaro', 1980: 'Timbiriche', 1990: 'Re (Café Tacuba album)', 2000: 'RBD', 2010: 'Hasta la Raíz', 2020: 'Ella Baila Sola (song)'},
 }
 
 
