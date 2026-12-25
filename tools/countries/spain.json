@@ -1,0 +1,18 @@
+{
+ "country": "Spain",
+ "store": "es",
+ "extra": true,
+ "archive": [
+  [1900, 1902, "Las astas del toro", "Marino Aineto", "78_lasastasdeltoro_078_10"],
+  [1900, 1903, "Château Margaux", "Isabel Grassot", "78_chateaumargaux_289_16"],
+  [1900, 1903, "Marina: Salida del tenor", "Manuel Utor", "78_salidadeltenor_100_01"],
+  [1900, 1903, "Marina: En las alas del deseo", "Manuel Utor", "78_enlasalasdeldeseo_100_02"],
+  [1900, 1903, "El año pasado por agua: Mazurca de los paraguas", "Señorita Astort y Señor Moreno", "ElAnoPassadoAstort64083"],
+  [1900, 1904, "Voci di primavera (Strauss)", "María Barrientos", "maria-barrientos-johan-strauss-voce-di-primavera-fonotipia-39012"],
+  [1900, 1906, "Caro nome (Verdi)", "María Barrientos", "78_caronome_169_15"],
+  [1900, 1909, "Allí fueron mis quebrantos (Malagueña)", "Antonio Chacón", "antonio-chacon-alli-fueron-mis-quebrantos"],
+  [1900, 1909, "Coro y bacanal (Saint-Saëns)", "Banda del Real Cuerpo de Guardias Alabarderos", "loc-jukebox-297782-coro-y-bacanal"],
+  [1900, 1909, "Minué (Haydn)", "Banda del Real Cuerpo de Guardias Alabarderos", "loc-jukebox-327940-minu-de-la-sinfonia-iia"]
+ ],
+ "songs": {}
+}
