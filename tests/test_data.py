@@ -6,6 +6,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DECADES = {str(year) for year in range(1900, 2030, 10)}
+# Songs the catalogue misdates, with the year they were really recorded.
+# Source: https://en.wikipedia.org/wiki/George_Formby_on_screen,_stage,_record_and_radio
+MISDATED = {('George Formby', "Why Don't Women Like Me"): 1933, ('George Formby', "Swimmin' with the Wimmin'"): 1933}
 
 
 def load(path):
@@ -37,6 +40,12 @@ class Songs(unittest.TestCase):
             with self.subTest(country=country, decade=decade, title=song['title']):
                 self.assertTrue(int(decade) <= song['year'] < int(decade) + 10)
                 self.assertTrue(song['released'].startswith(str(song['year'])))
+
+    def test_misdated_songs_are_not_listed_under_the_wrong_decade(self):
+        for country, decade, song in self.rows:
+            year = MISDATED.get((song['artist'], song['title']))
+            if year:
+                self.assertEqual(int(decade), year // 10 * 10, f"{country}: {song['title']} was recorded in {year}")
 
     def test_every_song_has_a_title_an_artist_and_secure_links(self):
         for country, decade, song in self.rows:
