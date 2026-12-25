@@ -1,0 +1,13 @@
+{
+ "country": "United Kingdom",
+ "store": "gb",
+ "extra": true,
+ "songs": {
+  "1940": [
+   ["Arthur Askey", "It's a Hap-Hap-Happy Day (1940 Recording)"],
+   ["Arthur Askey", "Get In Your Shelter (1940 Recording)"],
+   ["Arthur Askey", "The Proposal (1940 Recording)"],
+   ["George Formby", "Auntie Maggie's Remedy"]
+  ]
+ }
+}

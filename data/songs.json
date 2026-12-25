@@ -4334,6 +4334,58 @@
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview19/v4/63/dc/ae/63dcaedf-e059-5ab6-1abf-47aef94f7d4d/mzaf_7490342087233551570.plus.aac.p.m4a",
      "link": "https://music.apple.com/gb/album/now-is-the-hour/765456886?i=765456932&uo=4",
      "store": "gb"
+    },
+    {
+     "id": 305313078,
+     "title": "It's a Hap-Hap-Happy Day (1940 Recording)",
+     "artist": "Arthur Askey",
+     "album": "Band Waggon / Arthur Askey Goes to War (Remastered)",
+     "released": "1940-01-01",
+     "year": 1940,
+     "genre": "Spoken Word",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/cc/b7/96/mzi.pvhuwzqc.jpg/600x600bb.jpg",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/Music5/v4/f3/ac/32/f3ac323c-4955-7e45-504a-dca675210538/mzaf_1681780570028680223.plus.aac.p.m4a",
+     "link": "https://music.apple.com/gb/album/its-a-hap-hap-happy-day-1940-recording/305312998?i=305313078&uo=4",
+     "store": "gb"
+    },
+    {
+     "id": 305313205,
+     "title": "Get In Your Shelter (1940 Recording)",
+     "artist": "Arthur Askey",
+     "album": "Band Waggon / Arthur Askey Goes to War (Remastered)",
+     "released": "1940-01-01",
+     "year": 1940,
+     "genre": "Spoken Word",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/cc/b7/96/mzi.pvhuwzqc.jpg/600x600bb.jpg",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/Music5/v4/83/ff/4d/83ff4d97-6943-bddf-7dbd-d8c162df1e01/mzaf_808644247908019277.plus.aac.p.m4a",
+     "link": "https://music.apple.com/gb/album/get-in-your-shelter-1940-recording/305312998?i=305313205&uo=4",
+     "store": "gb"
+    },
+    {
+     "id": 305313125,
+     "title": "The Proposal (1940 Recording)",
+     "artist": "Arthur Askey",
+     "album": "Band Waggon / Arthur Askey Goes to War (Remastered)",
+     "released": "1940-01-01",
+     "year": 1940,
+     "genre": "Spoken Word",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/cc/b7/96/mzi.pvhuwzqc.jpg/600x600bb.jpg",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/Music7/v4/7f/43/c6/7f43c657-ed77-2316-d7ed-e603b76ea36e/mzaf_5231897035978802110.plus.aac.p.m4a",
+     "link": "https://music.apple.com/gb/album/the-proposal-1940-recording/305312998?i=305313125&uo=4",
+     "store": "gb"
+    },
+    {
+     "id": 620940408,
+     "title": "Auntie Maggie's Remedy",
+     "artist": "George Formby",
+     "album": "The Very Best of George Formby - 100 Tracks including his Greatest Hits and Most Requested Favourites",
+     "released": "1941-01-01",
+     "year": 1941,
+     "genre": "Pop",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/90/33/ec/9033ecb4-aba1-b177-6eec-f11f93009d80/100_George_Formby.jpg/600x600bb.jpg",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3f/16/8c/3f168c8d-1e4a-1540-12cb-3cb7c8314bf3/mzaf_1828493934350485070.plus.aac.p.m4a",
+     "link": "https://music.apple.com/gb/album/auntie-maggies-remedy/620938181?i=620940408&uo=4",
+     "store": "gb"
     }
    ],
    "1950": [
