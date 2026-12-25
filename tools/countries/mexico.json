@@ -13,7 +13,18 @@
   [1910, 1919, "Adelita", "Trío González", "loc-jukebox-32764-adelita"],
   [1910, 1919, "La pajarera", "Trío González", "loc-jukebox-32886-la-pajarera"],
   [1920, 1920, "Valentín Mancera", "Trío González", "loc-jukebox-35229-valent-n-mancera"],
-  [1920, 1920, "Cuando escuches este vals", "Trío González", "loc-jukebox-35232-cuando-escuches-este-vals"]
+  [1920, 1920, "Cuando escuches este vals", "Trío González", "loc-jukebox-35232-cuando-escuches-este-vals"],
+  [1920, 1920, "Las mañanitas", "Trío González", "loc-jukebox-35389-las-ma-anitas"],
+  [1920, 1920, "Estrellita", "Trío González", "loc-jukebox-35362-estrellita"],
+  [1920, 1920, "El zarape", "Trío González", "loc-jukebox-35383-el-zarape"],
+  [1920, 1920, "Ojos tapatíos", "José Mojica", "edison-76015_01_7275"],
+  [1920, 1920, "Virgencita", "José Mojica", "edison-76016_01_7274"],
+  [1920, 1921, "Qué bonita chaparrita", "Trío Nava", "loc-jukebox-43317-qu-bonita-chaparrita"],
+  [1920, 1921, "La borrachita", "Trío Nava", "loc-jukebox-189068-la-borrachita"],
+  [1920, 1923, "Chula la mañana", "Rodolfo Hoyos y Enrique Herrera Vega", "loc-jukebox-66079-chula-la-ma-ana"],
+  [1920, 1923, "El conejo", "Rodolfo Hoyos y Enrique Herrera Vega", "loc-jukebox-66081-el-conejo"],
+  [1920, 1923, "El venadito", "Quiroz y Muñoz", "loc-jukebox-8058-el-venadito"],
+  [1920, 1923, "Así es el mundo", "Quiroz y Muñoz", "loc-jukebox-8065-as-es-el-mundo"]
  ],
  "songs": {
   "1930": [

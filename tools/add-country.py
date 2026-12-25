@@ -1,6 +1,9 @@
 """Add one featured country's songs to data/songs.json without rebuilding the others.
 
     python tools/add-country.py brazil [mexico ...]        (run from the project root)
+    python tools/add-country.py --new mexico               (keep the songs already listed, look up only new picks)
+
+A file marked "extra" holds only additions to a place whose first picks live in resolve-songs.py, so it always keeps.
 
 Each tools/countries/<slug>.json lists the picks: Apple catalogue songs by decade ([artist, title], with
 a third item, "search", when the song is outside the artist's 200 best-known tracks) and dated archive
@@ -73,30 +76,40 @@ def archive(year, title, artist, identifier):
             'link': f'https://archive.org/details/{identifier}', 'source': 'Internet Archive'}
 
 
-def add(slug):
+def listed(songs, artist, title):
+    want = rules.norm(title)
+    return any(rules.same_artist(artist, x['artist']) and rules.close(want, rules.norm(x['title'])) for x in songs)
+
+
+def add(slug, keep=False):
     with open(os.path.join(HERE, 'countries', f'{slug}.json'), encoding='utf-8') as f:
         spec = json.load(f)
-    found, missing = {}, []
-    rows = spec.get('archive', [])
+    with open('data/songs.json', encoding='utf-8') as f:
+        data = json.load(f)
+    keep = keep or spec.get('extra', False)
+    found, missing = {int(d): list(l) for d, l in data['songs'].get(spec['country'], {}).items()} if keep else {}, []
+    before = sum(map(len, found.values()))
+    ids = {x['id'] for l in found.values() for x in l}
+    rows = [row for row in spec.get('archive', []) if f'archive-{row[4]}' not in ids]
     with ThreadPoolExecutor(3) as pool:
         songs = list(pool.map(lambda row: archive(*row[1:]), rows))
     for (decade, year, title, artist, identifier), song in zip(rows, songs):
         found.setdefault(decade, []).append(song) if song else missing.append(f'{decade} {artist} - {title}')
-    for decade, picks in spec['songs'].items():
+    for decade, picks in spec.get('songs', {}).items():
         for artist, title, *by_title in picks:
+            if keep and listed(found.get(int(decade), []), artist, title):
+                continue
             song = apple(spec['store'], catalogue(slug, spec['store'], artist, title if by_title else None), int(decade), title)
             listing = found.setdefault(int(decade), [])
             if song and all(song['id'] != x['id'] for x in listing):
                 listing.append(song)
             elif not song:
                 missing.append(f'{decade} {artist} - {title}')
-    with open('data/songs.json', encoding='utf-8') as f:
-        data = json.load(f)
     data['songs'][spec['country']] = {str(d): found[d] for d in sorted(found) if found[d]}
     with open('data/songs.json', 'w', encoding='utf-8', newline='\n') as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
     counts = ' '.join(f'{d}:{len(found.get(d, []))}' for d in range(1900, 2030, 10))
-    print(f"{spec['country']}: {sum(map(len, found.values()))} added  {counts}")
+    print(f"{spec['country']}: {sum(map(len, found.values())) - before} added  {counts}")
     for line in missing:
         print('  not found:', line)
 
@@ -104,4 +117,5 @@ def add(slug):
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
     for name in sys.argv[1:]:
-        add(name)
+        if name != '--new':
+            add(name, keep='--new' in sys.argv)
