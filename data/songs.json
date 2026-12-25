@@ -10745,6 +10745,32 @@
      "preview": "https://archive.org/download/estasmelhor1908/estas-melhor.mp3",
      "link": "https://archive.org/details/estasmelhor1908",
      "source": "Internet Archive"
+    },
+    {
+     "id": "archive-PatpioSilvaPrimeiroAmor1904",
+     "title": "Primeiro amor",
+     "artist": "Patápio Silva",
+     "album": "Internet Archive",
+     "released": "1904",
+     "year": 1904,
+     "genre": "",
+     "artwork": "",
+     "preview": "https://archive.org/download/PatpioSilvaPrimeiroAmor1904/Pat%C3%A1pio%20Silva%20-%20Primeiro%20amor%20%281904%29.mp3",
+     "link": "https://archive.org/details/PatpioSilvaPrimeiroAmor1904",
+     "source": "Internet Archive"
+    },
+    {
+     "id": "archive-AsLaranjasDaSabina",
+     "title": "As laranjas da Sabina",
+     "artist": "Pepa Delgado",
+     "album": "Internet Archive",
+     "released": "1906",
+     "year": 1906,
+     "genre": "",
+     "artwork": "",
+     "preview": "https://archive.org/download/AsLaranjasDaSabina/Pepa%20Delgado%20-%20As%20laranjas%20da%20sabina%20-%20Artur%20Azevedo%20-%201906.mp3",
+     "link": "https://archive.org/details/AsLaranjasDaSabina",
+     "source": "Internet Archive"
     }
    ],
    "1910": [
@@ -10837,6 +10863,32 @@
      "artwork": "",
      "preview": "https://archive.org/download/78_feux-follets_guiomar-novaes-i-philipp_gbia0054677a/Feux%20-%20Follets%20-%20Guiomar%20Novaes%20-%20I.%20Philipp.mp3",
      "link": "https://archive.org/details/78_feux-follets_guiomar-novaes-i-philipp_gbia0054677a",
+     "source": "Internet Archive"
+    },
+    {
+     "id": "archive-saudades-moacyr",
+     "title": "Saudades de Moacyr",
+     "artist": "Banda da Casa Edison",
+     "album": "Internet Archive",
+     "released": "1912",
+     "year": 1912,
+     "genre": "",
+     "artwork": "",
+     "preview": "https://archive.org/download/saudades-moacyr/saudades-moacyr.mp3",
+     "link": "https://archive.org/details/saudades-moacyr",
+     "source": "Internet Archive"
+    },
+    {
+     "id": "archive-cancaocavalaria",
+     "title": "Canção da Cavalaria",
+     "artist": "Banda do Corpo de Bombeiros",
+     "album": "Internet Archive",
+     "released": "1918",
+     "year": 1918,
+     "genre": "",
+     "artwork": "",
+     "preview": "https://archive.org/download/cancaocavalaria/FILE0001.mp3",
+     "link": "https://archive.org/details/cancaocavalaria",
      "source": "Internet Archive"
     }
    ],
