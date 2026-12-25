@@ -1,10 +1,26 @@
+<div align="center">
+
 # Chronotune
 
-Chronotune (formerly Periodify) is a cinematic atlas of musical history. It opens on a full-screen photograph, fades through charcoal into a large interactive Earth, and lets you choose a place and a decade, listen to real recordings from them, read sourced notes, and compare two places side by side.
+**Every place has a soundtrack.** An interactive atlas of music history: spin the globe, pick a decade, and listen.
 
-**[Open the live site](https://tanmayrai001.github.io/Chronotune/)**
+[![Checks](https://github.com/TanmayRai001/Chronotune/actions/workflows/checks.yml/badge.svg)](https://github.com/TanmayRai001/Chronotune/actions/workflows/checks.yml)
+<img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square" alt="JavaScript">
+<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
+<img src="https://img.shields.io/badge/No%20build%20step-8a6d3b?style=flat-square" alt="No build step">
+
+[**Open the live site →**](https://tanmayrai001.github.io/Chronotune/)
 
 [![The opening: a close-up of a spinning record under the words "Every place has a soundtrack."](assets/share/preview.jpg)](https://tanmayrai001.github.io/Chronotune/)
+
+| 16 featured places | 13 decades | 1,700+ recordings | 190+ sourced notes |
+|:---:|:---:|:---:|:---:|
+
+</div>
+
+## About
+
+Chronotune (formerly Periodify) opens on a full-screen photograph, fades through charcoal into a large interactive Earth, and lets you choose a place and a decade, listen to real recordings from them, read sourced notes, and compare two places side by side.
 
 ## Run locally
 
