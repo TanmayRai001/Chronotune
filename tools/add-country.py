@@ -68,11 +68,12 @@ def archive(year, title, artist, identifier):
     if year >= 1926:
         raise ValueError('archive recordings must be dated before 1926')
     files = get(f'https://archive.org/metadata/{identifier}').get('files', [])
-    mp3 = sorted((f['name'] for f in files if f['name'].lower().endswith('.mp3') and not f['name'].startswith('_')), key=len)
-    if not mp3:
+    audio = [f['name'] for f in files if f['name'].lower().endswith(('.mp3', '.m4a')) and not f['name'].startswith('_')]
+    if not audio:
         return None
+    name = min(audio, key=lambda n: (not n.lower().endswith('.mp3'), len(n)))  # an MP3 when there is one, else the M4A
     return {'id': f'archive-{identifier}', 'title': title, 'artist': artist, 'album': 'Internet Archive', 'released': str(year), 'year': year,
-            'genre': '', 'artwork': '', 'preview': f'https://archive.org/download/{identifier}/{urllib.parse.quote(mp3[0])}',
+            'genre': '', 'artwork': '', 'preview': f'https://archive.org/download/{identifier}/{urllib.parse.quote(name)}',
             'link': f'https://archive.org/details/{identifier}', 'source': 'Internet Archive'}
 
 
