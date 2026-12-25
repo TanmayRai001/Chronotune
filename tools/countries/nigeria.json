@@ -3,6 +3,13 @@
  "store": "ng",
  "archive": [],
  "songs": {
+  "1950": [
+   ["Olatunji", "Jin-Go-Lo-Ba (Jin-Go-Low-Bah)"],
+   ["Olatunji", "Oya (Aw-Yah)"],
+   ["Olatunji", "Kiyakiya (Key-Ya-Key-Ya)"],
+   ["Olatunji", "Baba Jinde (Baba-Gee-Un-Day)"],
+   ["Olatunji", "Oyin Momo Ado (Oh-Yin-Maw-Maw-Ah-Dough)"]
+  ],
   "1960": [
    ["Victor Uwaifo", "Joromi"],
    ["Victor Uwaifo", "Siwo Siwo"],
@@ -11,7 +18,11 @@
    ["Cardinal Rex Jim Lawson", "Love Mu Adure"],
    ["Rex Lawson", "Bere Bote"],
    ["Victor Olaiya", "Omopupa"],
-   ["I.K. Dairo", "iyawo Oniwa Kiwa"]
+   ["I.K. Dairo", "iyawo Oniwa Kiwa"],
+   ["Babatunde Olatunji", "Ayinde"],
+   ["Babatunde Olatunji", "Bethelehemu"],
+   ["Babatunde Olatunji", "Frekoba"],
+   ["Babatunde Olatunji", "Ire Dodo Ye"]
   ],
   "1970": [
    ["Fela Kuti", "Zombie"],
@@ -26,7 +37,17 @@
    ["King Sunny Ade", "Ejire Ara Isokun"],
    ["King Sunny Ade", "Ekilo Fomo Ode"],
    ["I.K. Dairo", "Omo Owa Ijesha"],
-   ["Victor Uwaifo", "Five Days a Week Love"]
+   ["Victor Uwaifo", "Five Days a Week Love"],
+   ["Celestine Ukwu", "Ije Enu"],
+   ["Celestine Ukwu", "Igede"],
+   ["Celestine Ukwu", "Usondu"],
+   ["Oriental Brothers International", "Oriental Special"],
+   ["Oriental Brothers International", "Iheoma Agighi Onye Oso"],
+   ["Tony Allen", "Jealousy"],
+   ["Tony Allen", "No Discrimination"],
+   ["Ofege", "It's Not Easy"],
+   ["Ofege", "Try and Love"],
+   ["Christy Essien-Igbokwe", "You Can't Change a Man"]
   ],
   "1980": [
    ["King Sunny Ade", "Ja Funmi"],
@@ -42,7 +63,12 @@
    ["Victor Olaiya", "Kiriji Kenkeluke"],
    ["Onyeka Onwenu", "Ekwe"],
    ["Chief Stephen Osita Osadebe", "Osondi Owendi"],
-   ["Christy Essien-Igbokwe", "Seun Rere"]
+   ["Christy Essien-Igbokwe", "Seun Rere"],
+   ["Sikiru Ayinde Barrister", "Fuji Garbage"],
+   ["Salawa Abeni", "India Waka"],
+   ["Tony Allen", "Nepa"],
+   ["Christy Essien-Igbokwe", "Iya Mi Ranti"],
+   ["Sonny Okosuns", "Tire Ni Oluwa"]
   ],
   "1990": [
    ["Femi Kuti", "Wonder Wonder"],
