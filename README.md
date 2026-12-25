@@ -4,14 +4,14 @@
 
 **Every place has a soundtrack.** An interactive atlas of music history: spin the globe, pick a decade, and listen.
 
-[![Checks](https://github.com/TanmayRai001/Chronotune/actions/workflows/checks.yml/badge.svg)](https://github.com/TanmayRai001/Chronotune/actions/workflows/checks.yml)
+[![Checks](https://github.com/definitelynot-tanmay/Chronotune/actions/workflows/checks.yml/badge.svg)](https://github.com/definitelynot-tanmay/Chronotune/actions/workflows/checks.yml)
 <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square" alt="JavaScript">
 <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js">
 <img src="https://img.shields.io/badge/No%20build%20step-8a6d3b?style=flat-square" alt="No build step">
 
-[**Open the live site →**](https://tanmayrai001.github.io/Chronotune/)
+[**Open the live site →**](https://definitelynot-tanmay.github.io/Chronotune/)
 
-[![The opening: a close-up of a spinning record under the words "Every place has a soundtrack."](assets/share/preview.jpg)](https://tanmayrai001.github.io/Chronotune/)
+[![The opening: a close-up of a spinning record under the words "Every place has a soundtrack."](assets/share/preview.jpg)](https://definitelynot-tanmay.github.io/Chronotune/)
 
 | 16 featured places | 13 decades | 1,700+ recordings | 190+ sourced notes |
 |:---:|:---:|:---:|:---:|
