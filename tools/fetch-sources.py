@@ -27,7 +27,7 @@ def summaries(titles):
     """{asked-for title: {title, url, extract}} for up to 20 articles in one request; missing articles and disambiguation pages are left out."""
     query = urllib.parse.urlencode({'action': 'query', 'format': 'json', 'formatversion': 2, 'redirects': 1, 'titles': '|'.join(titles),
                                     'prop': 'extracts|info', 'inprop': 'url', 'exintro': 1, 'explaintext': 1, 'exlimit': 20})
-    request = urllib.request.Request('https://en.wikipedia.org/w/api.php?' + query, headers={'User-Agent': 'periodify-data-build/1.0 (static site build script)'})
+    request = urllib.request.Request('https://en.wikipedia.org/w/api.php?' + query, headers={'User-Agent': 'chronotune-data-build/1.0 (static site build script)'})
     with urllib.request.urlopen(request, timeout=25) as response:
         data = json.load(response)['query']
     renamed = {r['from']: r['to'] for kind in ('normalized', 'redirects') for r in data.get(kind, [])}

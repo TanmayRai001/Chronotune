@@ -1,4 +1,4 @@
-"""Periodify story notes: one per (country, decade), each paraphrased from the Wikipedia summary it cites
+"""Chronotune story notes: one per (country, decade), each paraphrased from the Wikipedia summary it cites
 (tools/sources.json, fetched by tools/fetch-sources.py). A slot is left out, and shown on the site as not yet
 researched, when its source says nothing about that decade. Writes data/notes.json."""
 import json

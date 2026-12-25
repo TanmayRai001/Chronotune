@@ -1,10 +1,10 @@
-# Periodify
+# Chronotune
 
-Periodify (formerly Radiooo) is a cinematic atlas of musical history. It opens on a full-screen photograph, fades through charcoal into a large interactive Earth, and lets you choose a place and a decade, listen to real recordings from them, read sourced notes, and compare two places side by side.
+Chronotune (formerly Periodify) is a cinematic atlas of musical history. It opens on a full-screen photograph, fades through charcoal into a large interactive Earth, and lets you choose a place and a decade, listen to real recordings from them, read sourced notes, and compare two places side by side.
 
-**[Open the live site](https://tanmayrai001.github.io/Periodify/)**
+**[Open the live site](https://tanmayrai001.github.io/Chronotune/)**
 
-[![The opening: a close-up of a spinning record under the words "Every place has a soundtrack."](assets/share/preview.jpg)](https://tanmayrai001.github.io/Periodify/)
+[![The opening: a close-up of a spinning record under the words "Every place has a soundtrack."](assets/share/preview.jpg)](https://tanmayrai001.github.io/Chronotune/)
 
 ## Run locally
 

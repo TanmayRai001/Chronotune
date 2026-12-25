@@ -19,8 +19,8 @@ _spec = importlib.util.spec_from_file_location('resolve_songs', os.path.join(HER
 rules = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(rules)
 
-UA = {'User-Agent': 'periodify-data-build/1.0'}
-CACHE = os.environ.get('PERIODIFY_CACHE')  # optional folder of saved catalogue answers, so a rerun asks for nothing twice
+UA = {'User-Agent': 'chronotune-data-build/1.0'}
+CACHE = os.environ.get('CHRONOTUNE_CACHE')  # optional folder of saved catalogue answers, so a rerun asks for nothing twice
 
 
 def get(url):

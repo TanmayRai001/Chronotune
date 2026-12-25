@@ -91,7 +91,7 @@ function metaFor(name = state.country) {
   const point = name === state.country ? state.countryCoords : null;
   return {
     display: name, region: '', lat: point?.lat ?? null, lng: point?.lng ?? null, palette: ['#88746a', '#526966'],
-    overview: 'This country is on the Periodify globe, but its notes are still being researched. The archive will grow here without filling gaps with guesses.',
+    overview: 'This country is on the Chronotune globe, but its notes are still being researched. The archive will grow here without filling gaps with guesses.',
     genres: [], artists: [], archivePending: true,
   };
 }
@@ -330,7 +330,7 @@ function renderAll({ animate = false } = {}) {
   state.tracks = songsFor(state.country, state.decade).map((song) => toTrack(song, state.country, state.decade));
   if (state.roomIndex >= state.tracks.length) state.roomIndex = 0;
   renderCarousel(); renderPanels(animate); renderRoom(); renderTracks(); renderSavedButton(); renderStories();
-  document.title = `Periodify — ${displayCountry()} in the ${state.decade}s`;
+  document.title = `Chronotune — ${displayCountry()} in the ${state.decade}s`;
 }
 
 function renderArchiveStats() {
@@ -376,7 +376,7 @@ function initGlobe() {
       $('globeWrap').classList.add('globe-fallback');
       $('globe').innerHTML = '<div class="fallback-earth"><span>The Earth could not load.<br />The listed places and search still work.</span></div>';
       setStatus('Earth unavailable', 'offline');
-      console.warn('Periodify globe unavailable:', error);
+      console.warn('Chronotune globe unavailable:', error);
     }
   })();
 }
@@ -385,12 +385,12 @@ function initGlobe() {
 let atlasOnScreen = true;
 function syncGlobeRunning() {
   if (!earth || !state.globeReady) return;
-  if (window.periodifyThreshold?.globeVisible === false || !atlasOnScreen) earth.pause(); else earth.resume();
+  if (window.chronotuneThreshold?.globeVisible === false || !atlasOnScreen) earth.pause(); else earth.resume();
 }
 if ('IntersectionObserver' in window) {
   new IntersectionObserver(([entry]) => { atlasOnScreen = entry.isIntersecting; syncGlobeRunning(); }).observe(document.querySelector('.atlas'));
 }
-document.addEventListener('periodify:globe-visibility', syncGlobeRunning);
+document.addEventListener('chronotune:globe-visibility', syncGlobeRunning);
 function setStatus(text, mode) { $('appStatus').textContent = text; document.body.classList.toggle('earth-online', mode === 'online'); document.body.classList.toggle('earth-offline', mode === 'offline'); }
 // Keep the camera tilt modest so high-latitude places sit above centre instead of turning the pole toward the viewer.
 const VIEW_TILT_LIMIT = 25;
@@ -572,7 +572,7 @@ function setView(view) {
 function scrollToSection(id) { const el = $(id); el.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' }); if (el.tabIndex >= 0 || el.hasAttribute('tabindex')) el.focus({ preventScroll: true }); }
 function scrollToContext() { scrollToSection('exploreContent'); }
 // "top" of the app is the end of the opening runway; the very top of the page is the opening itself
-function appTop() { return window.periodifyThreshold?.appTop() ?? 0; }
+function appTop() { return window.chronotuneThreshold?.appTop() ?? 0; }
 function scrollToTop() { window.scrollTo({ top: appTop(), behavior: reducedMotion ? 'auto' : 'smooth' }); }
 function scrollToOpening() { window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' }); }
 

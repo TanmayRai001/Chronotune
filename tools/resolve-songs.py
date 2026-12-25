@@ -1,4 +1,4 @@
-"""Resolve Periodify's curated song candidates against the public iTunes Search API.
+"""Resolve Chronotune's curated song candidates against the public iTunes Search API.
 
 A candidate is kept only when Apple's catalogue has a matching recording whose release date falls inside the
 candidate's decade, so nothing on the site rests on memory alone. Output: data/songs.json (kept) and
@@ -227,7 +227,7 @@ def search(term, store):
     url = 'https://itunes.apple.com/search?' + urllib.parse.urlencode({'term': term, 'entity': 'song', 'limit': 50, 'country': store})
     for attempt in range(4):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'periodify-data-build/1.0'}), timeout=20) as response:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'chronotune-data-build/1.0'}), timeout=20) as response:
                 return json.load(response).get('results', [])
         except Exception as error:  # rate limits answer 403/429; back off and retry
             time.sleep(8 * (attempt + 1))

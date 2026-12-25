@@ -12,7 +12,7 @@ Curious listeners who want to explore how music sounded in different places and 
 
 ## Product Purpose
 
-Periodify is a browser-based musical time machine: rotate a textured Earth, pick a country, choose a decade, read short editorial context, and listen. Success is a first-time visitor understanding within seconds that they can travel by place and time, and leaving with something specific they learned.
+Chronotune is a browser-based atlas of music history: rotate a textured Earth, pick a country, choose a decade, read short editorial context, and listen. Success is a first-time visitor understanding within seconds that they can travel by place and time, and leaving with something specific they learned.
 
 ## Positioning
 
@@ -34,7 +34,7 @@ Desktop and laptop browsers first, also tablets and phones. Static site served o
 
 ## Brand Commitments
 
-- Name: Periodify (formerly Radiooo); use this exact spelling in all UI.
+- Name: Chronotune (formerly Periodify); use this exact spelling in all UI.
 - Binding visual direction from the owner: cinematic, dark, editorial; near-black/charcoal and muted midnight-blue ground, warm ivory type, restrained muted gold accent, occasional muted amber or red highlight. No neon, no excessive gradients or glow.
 
 ## Evidence on Hand

@@ -1,4 +1,4 @@
-// Periodify — the opening threshold.
+// Chronotune — the opening threshold.
 // One timeline, driven only by the scroll position through the runway (p: 0 → 1). Plain scroll, no locking, and every
 // frame is a pure function of scrollY, so scrolling back plays it in reverse.
 //
@@ -54,9 +54,9 @@ if (threshold) {
     appTop: () => runwayLength,
     globeVisible: true,
     // stops every listener, observer and frame this module started (the page itself never needs to call it)
-    destroy() { controller.abort(); cancelAnimationFrame(frame); cancelAnimationFrame(glide); delete window.periodifyThreshold; },
+    destroy() { controller.abort(); cancelAnimationFrame(frame); cancelAnimationFrame(glide); delete window.chronotuneThreshold; },
   };
-  window.periodifyThreshold = api;
+  window.chronotuneThreshold = api;
 
   function setStep(elements, t, rise) {
     const value = t >= 1 ? '1' : t.toFixed(3);
@@ -105,7 +105,7 @@ if (threshold) {
     if (visible !== globeVisible) {
       globeVisible = visible;
       api.globeVisible = visible;
-      document.dispatchEvent(new CustomEvent('periodify:globe-visibility', { detail: { visible } }));
+      document.dispatchEvent(new CustomEvent('chronotune:globe-visibility', { detail: { visible } }));
     }
   }
 

@@ -1,4 +1,4 @@
-// Periodify — section reveals.
+// Chronotune — section reveals.
 // As each section below the atlas first comes into view, its parts rise a few pixels and fade in, one after the
 // other. Opacity and transform only, played once per element, and skipped entirely for reduced motion. Nothing is
 // hidden until the browser has confirmed it can observe scrolling, so a failed observer never hides content.

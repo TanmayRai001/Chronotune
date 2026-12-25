@@ -1,5 +1,5 @@
 ---
-name: Periodify
+name: Chronotune
 description: A listening instrument tuned by place and time.
 colors:
   ground: "#08090c"
@@ -138,13 +138,13 @@ components:
     padding: "10px 18px"
 ---
 
-# Design System: Periodify
+# Design System: Chronotune
 
 ## Overview
 
 **Creative North Star: "The Tuning Dial"**
 
-Periodify is a listening instrument tuned by place and time. The Earth sits dead centre as the dial, held by faint hairline rings inside a single pool of midnight blue; the question stands on its left flank, the tuned station's facts on its right, and time runs beneath it as a ruled horizontal timeline with a large didone numeral for the selected decade. A flat player bar closes the frame. Everything else stays near-black, thin and quiet so the globe and the type carry the room.
+Chronotune is a listening instrument tuned by place and time. The Earth sits dead centre as the dial, held by faint hairline rings inside a single pool of midnight blue; the question stands on its left flank, the tuned station's facts on its right, and time runs beneath it as a ruled horizontal timeline with a large didone numeral for the selected decade. A flat player bar closes the frame. Everything else stays near-black, thin and quiet so the globe and the type carry the room.
 
 The register is cinematic and editorial: record-sleeve didone display over a plain, precise grotesk, warm ivory on near-black, 1px ivory hairlines in place of boxes, and one muted gold mark per cluster that tells the eye what to touch. Surfaces are flat. Depth comes from the midnight pool, a sparse static star dust masked around the globe, and the textured Earth itself (smooth polar ice band, no sun glint, no atmosphere rim by default). Density is moderate: every viewport surfaces specific facts (country, coordinates, genres, artists, decade note, sources), never mood alone.
 

@@ -1,4 +1,4 @@
-// Periodify globe — realistic Earth, tuned for a near-black UI.
+// Chronotune globe — realistic Earth, tuned for a near-black UI.
 // Usage:
 //   import { createGlobe } from './globe.js';
 //   const globe = createGlobe(document.getElementById('globe'), {

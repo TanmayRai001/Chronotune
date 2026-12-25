@@ -5,7 +5,7 @@ Wikimedia Commons files are used only when marked public domain; Internet Archiv
 Entries are merged into data/songs.json (entries already there are skipped, so the script can be rerun). Run from the project root."""
 import hashlib, json, sys, time, urllib.parse, urllib.request
 
-UA = {'User-Agent': 'periodify-data-build/1.0 (static site build script)'}
+UA = {'User-Agent': 'chronotune-data-build/1.0 (static site build script)'}
 RU, UK, DE, ES, JP = 'Russia', 'United Kingdom', 'Germany', 'Spain', 'Japan'
 
 # (country, decade, year, title, performer, start of the Commons file name)
