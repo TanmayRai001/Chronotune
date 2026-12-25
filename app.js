@@ -71,6 +71,8 @@ const playback = createAudioController(audio, {
 
 // ---------------------------------------------------------------- helpers
 const icon = (name, cls = 'ui-icon') => `<svg class="${cls}" aria-hidden="true"><use href="${ICONS}#${name}"></use></svg>`;
+// DOMPurify drops these two by default: the icons are <use> references to our own sprite, and source links open in a new tab.
+DOMPurify.setConfig({ ADD_TAGS: ['use'], ADD_ATTR: ['target'] });
 const escapeHTML = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 const safeURL = (value) => (/^https:\/\//.test(value || '') ? value : '');
 const formatCoords = (lat, lng) => `${Math.abs(lat).toFixed(1)}° ${lat >= 0 ? 'N' : 'S'} · ${Math.abs(lng).toFixed(1)}° ${lng >= 0 ? 'E' : 'W'}`;

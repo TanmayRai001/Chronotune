@@ -81,6 +81,16 @@ class Page(unittest.TestCase):
         for path in set(re.findall(r'(?:src|href)="\./([^"#?]+)', page)):
             self.assertTrue((ROOT / path).is_file(), path)
 
+    def test_named_imports_are_in_the_import_map(self):
+        # The site has no build step: a browser cannot load `import x from 'package'` unless the page maps it.
+        page = (ROOT / 'index.html').read_text(encoding='utf-8')
+        known = json.loads(re.search(r'<script type="importmap">(.*?)</script>', page, re.S).group(1))['imports']
+        for script in ROOT.glob('*.js'):
+            for name in re.findall(r"^import\s(?:[^'\"]*?from\s*)?['\"]([^'\"]+)['\"]", script.read_text(encoding='utf-8'), re.M):
+                if not name.startswith(('./', '../', '/', 'https://')):
+                    with self.subTest(script=script.name, name=name):
+                        self.assertIn(name, known)
+
     def test_share_image_exists(self):
         page = (ROOT / 'index.html').read_text(encoding='utf-8')
         path = re.search(r'og:image" content="https://tanmayrai001\.github\.io/Periodify/([^"]+)', page).group(1)
